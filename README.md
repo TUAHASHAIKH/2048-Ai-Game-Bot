@@ -1,11 +1,11 @@
-# 🎮 2048 AI Game Bot
+# 2048 AI Game Bot
 
 An intelligent AI bot that plays the popular 2048 puzzle game using advanced search algorithms and heuristics. This project implements multiple AI strategies including **Expectimax with Alpha-Beta Pruning**, **Monte Carlo Tree Search**, and a **Hybrid approach** that dynamically switches between algorithms based on game state.
 
 ![Python](https://img.shields.io/badge/python-3.x-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
-## 🌟 Features
+## Features
 
 - **Multiple AI Algorithms**:
   - **Expectimax with Alpha-Beta Pruning**: Strategic depth-limited search for mid-game decisions
@@ -31,7 +31,7 @@ An intelligent AI bot that plays the popular 2048 puzzle game using advanced sea
   - Real-time score display
   - Smooth GUI using Tkinter
 
-## 🧠 AI Algorithms Explained
+## AI Algorithms Explained
 
 ### 1. Expectimax with Alpha-Beta Pruning
 Searches the game tree by:
@@ -60,7 +60,7 @@ Combines both algorithms intelligently:
 - Score ≥ 20,000 (preserving progress)
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Python 3.x
@@ -79,7 +79,7 @@ cd 2048-Ai-Game-Bot
 python main.py
 ```
 
-## 🎯 Usage
+## Usage
 
 ### Run with AI
 ```bash
@@ -100,7 +100,7 @@ from finalbot import runAI
 runAI()
 ```
 
-## 📊 Performance
+## Performance
 
 The Hybrid AI typically achieves:
 - **Average Score**: 30,000 - 60,000+
@@ -109,7 +109,7 @@ The Hybrid AI typically achieves:
 - **Success Rate (2048 tile)**: ~60-70%
 - **Moves per second**: 15-20 (with visualization)
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 2048-AI-main/
@@ -121,7 +121,7 @@ The Hybrid AI typically achieves:
 └── README.md        # Project documentation
 ```
 
-## 🔧 Configuration
+## Configuration
 
 ### Tuning AI Parameters
 
@@ -144,7 +144,7 @@ SCORE_MATRIX = [           # Position importance matrix
 ]
 ```
 
-## 🧮 Heuristic Function
+## Heuristic Function
 
 The AI uses a multi-faceted evaluation function:
 
@@ -154,7 +154,7 @@ The AI uses a multi-faceted evaluation function:
 4. **Empty Tiles**: Higher weight for boards with more free space
 5. **Tile Frequency**: Rewards having multiple tiles of the same value
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Feel free to:
 - Report bugs
@@ -162,11 +162,11 @@ Contributions are welcome! Feel free to:
 - Submit pull requests
 - Improve AI algorithms
 
-## 📝 License
+## License
 
 This project is open source and available under the MIT License.
 
-## 🎓 Academic Context
+## Academic Context
 
 This project was developed as part of an Artificial Intelligence course at NUST, demonstrating practical applications of:
 - Search algorithms (Expectimax, Alpha-Beta Pruning)
@@ -174,17 +174,17 @@ This project was developed as part of an Artificial Intelligence course at NUST,
 - Monte Carlo methods
 - Game tree search optimization
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Inspired by the original 2048 game by Gabriele Cirulli
 - Built with Python and Tkinter
 - Implements concepts from AI game-playing literature
 
-## 📧 Contact
+## Contact
 
 **Tuaha Shaikh**
 - GitHub: [@TUAHASHAIKH](https://github.com/TUAHASHAIKH)
 
 ---
 
-⭐ If you found this project helpful, please consider giving it a star!
+If you found this project helpful, please consider giving it a star!

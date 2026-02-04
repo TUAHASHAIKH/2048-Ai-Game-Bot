@@ -185,6 +185,10 @@ This project was developed as part of an Artificial Intelligence course at NUST,
 **Tuaha Shaikh**
 - GitHub: [@TUAHASHAIKH](https://github.com/TUAHASHAIKH)
 
+## Pictures
+<img width="1093" height="1146" alt="image" src="https://github.com/user-attachments/assets/d81eea94-6b0e-42ee-bdb1-f51124142a30" />
+<img width="1091" height="1144" alt="image" src="https://github.com/user-attachments/assets/f8b98865-647f-4e69-97e5-ddbf32d34dc3" />
+
 ---
 
 If you found this project helpful, please consider giving it a star!
